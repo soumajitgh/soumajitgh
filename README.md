@@ -17,7 +17,6 @@
     <td align="center" width="16.67%" height="88"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" /><br /><sub><b>Python</b></sub></td>
     <td align="center" width="16.67%" height="88"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" width="36" height="36" alt="Go" /><br /><sub><b>Go</b></sub></td>
     <td align="center" width="16.67%" height="88"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" height="36" alt="Java" /><br /><sub><b>Java</b></sub></td>
-    <td align="center" width="16.67%" height="88"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="36" height="36" alt="Dart" /><br /><sub><b>Dart</b></sub></td>
   </tr>
 </table>
 
